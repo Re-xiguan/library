@@ -10,7 +10,7 @@ class book:
     def show(self):
         print(f'书名：{self.name}\n作者：{self.author}\n数量：{self.count}\n')
 
-
+# Book management class
 
 class bookManagement:
     def __init__(self,books:list[book]):
