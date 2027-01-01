@@ -28,6 +28,8 @@ def returnBook(bm:book.bookManagement,id:str):
 
 def borrowBook(bm:book.bookManagement,id:str):
     book = bm.findBoodbyid(id)
+    if(book is None):
+        return None
     if(book.count == 0):
         return False
     book.count = book.count - 1
@@ -74,6 +76,8 @@ while(1):
         success = borrowBook(bookManage,id)
         if(success == False):
             print("该本书已经被全部借出")
+        elif success is None:
+            print("你所借的书籍不存在")
         else:
             print("成功借书")
     elif select == '4':
