@@ -33,6 +33,7 @@ def borrowBook(bm:book.bookManagement,id:str):
     if(book.count == 0):
         return False
     book.count = book.count - 1
+    return True
 
     
     
